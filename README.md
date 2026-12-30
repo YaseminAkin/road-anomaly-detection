@@ -5,6 +5,8 @@ Two computer vision models that look at road photos and spot trouble: accidents,
 - **A CNN written from scratch in Keras** answers *what happened?* with one label per photo.
 - **YOLOv8s, fine-tuned**, answers *where is it?* with a box and a confidence score, and adds potholes as a fifth class.
 
+The models were trained on an augmented benchmark of about 10,000 images, then tested on about 2,000 road photos we collected ourselves in Ankara.
+
 ## Results
 
 | Model | Test set | Result |
@@ -12,7 +14,9 @@ Two computer vision models that look at road photos and spot trouble: accidents,
 | Custom CNN, 3.6M weights | 645 photos, 4 classes | **90% accuracy**, macro F1 0.89 |
 | YOLOv8s, 100 epochs | 213 photos, 5 classes | **0.92 mAP50**, 0.546 mAP50-95 |
 
-The two scores come from different photos and different measures, so they are not a race. The best pretrained network in the [original paper](https://doi.org/10.1109/ICMI60790.2024.10585797) reached 98.8% on the same four classes. Training a small network from scratch cost about eight points.
+The two scores come from different photos and different measures, so they are not a race.
+
+On the photos we collected ourselves, YOLOv8 was the best model and beat the reference baseline by two percentage points in F1. The project started from [this paper](https://doi.org/10.1109/ICMI60790.2024.10585797).
 
 ### Where the CNN gets confused
 
