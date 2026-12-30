@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+    Accident       0.88      0.87      0.88       241
+        Fire       0.78      0.72      0.75       100
+       Fight       1.00      0.98      0.99       155
+   Snatching       0.91      1.00      0.96       149
+
+    accuracy                           0.90       645
+   macro avg       0.89      0.89      0.89       645
+weighted avg       0.90      0.90      0.90       645
